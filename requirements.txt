@@ -211,7 +211,7 @@ shellingham==1.5.4
     # via typer
 soupsieve==4.0
     # via beautifulsoup4
-sqlparse==0.6.0
+sqlparse==0.6.1
     # via
     #   django
     #   django-debug-toolbar
